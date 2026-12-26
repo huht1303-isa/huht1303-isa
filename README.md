@@ -101,4 +101,4 @@ Taking CS 111 (operating systems) and M51A (logic design). I'm posting notes and
 
 ---
 
-Resume: [English](./Haotong_Hu_Resume_EN_1.pdf) · [中文](./Haotong_Hu_Resume_CN_1.pdf) · Reach me at huht1303 [at] gmail [dot] com.
+Resume: [English](./Haotong_Hu_Resume_EN_1.pdf) · [中文](./Haotong_Hu_Resume_CN_1.pdf) · Reach me at isahht0621@g.ucla.edu.
