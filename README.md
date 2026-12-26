@@ -44,12 +44,13 @@ Real-time sign language → text translation. I owned the training side of the p
 **Before that**
 
 <details>
-<summary><b>Self-Reflective RAG</b>: published <i>A Self-Reflective Retrieval Augmented Generation System to Eliminate Hallucination in LLM Generation</i> (CSIT 2024), and I'm lead inventor on the patent application</summary>
+<summary><b>Self-Reflective RAG</b>: published <i>A Self-Reflective Retrieval Augmented Generation System to Eliminate Hallucination in LLM Generation</i> (CSEIT 2024, London, UK), and I'm lead inventor on the patent application</summary>
 <br>
 
 Student researcher, Jan 2024 – Sep 2025.
 
-- Publication: [DOI: 10.5121/csit.2024.141402](https://doi.org/10.5121/csit.2024.141402) · [SciSpace](https://scispace.com/papers/a-self-reflective-retrieval-augmented-generation-system-to-6ny0xqfz9etw)
+- Published in the proceedings of the [11th International Conference on Computer Science, Engineering and Information Technology (CSEIT 2024)](https://csitcp.net/volume/1414), London, United Kingdom, July 27–28, 2024; *Computer Science & Information Technology (CS & IT)*, Vol. 14, No. 14.
+- Publication links: [DOI: 10.5121/csit.2024.141402](https://doi.org/10.5121/csit.2024.141402) · [SciSpace](https://scispace.com/papers/a-self-reflective-retrieval-augmented-generation-system-to-6ny0xqfz9etw)
 - Built a self-reflective RAG architecture in LangChain with "reflective nodes" that check the quality of retrieved data before the model generates an answer
 - Designed a modular framework connecting unstructured data to LLM reasoning, which cut hallucination in long-sequence retrieval
 - Lead inventor on the Self-RAG algorithm patent application (#63/663,192)
