@@ -68,10 +68,12 @@ Student researcher, Jan 2024 – Sep 2025.
 </details>
 
 <details>
-<summary><b>NLP research</b>: mining adverse drug reactions from social media text (2023)</summary>
+<summary><b>NLP research</b>: mining adverse drug reactions from social media text (ICBioMed 2022; SPIE, 2023)</summary>
 <br>
 
-- Published *Natural language processing: mining adverse drug reactions from media texts*
+- Published *Natural language processing: mining adverse drug reactions from medical texts* in *Proceedings of SPIE*, Vol. 12611, Article 126110S (2023)
+- Conference: Second International Conference on Biological Engineering and Medical Science (ICBioMed 2022), Oxford, United Kingdom, November 7–13, 2022
+- Publication links: [DOI: 10.1117/12.2669576](https://doi.org/10.1117/12.2669576) · [SPIE Digital Library](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12611/126110S/Natural-language-processing--mining-adverse-drug-reactions-from-medical/10.1117/12.2669576.full)
 - Used CNNs and RNNs for fine-grained event detection on noisy Twitter/X data
 - Ran ablation studies to find which architecture best catches rare signals in unstructured text
 - Mentored by Prof. David Woodruff (CMU) through the Algorithms for Big Data program
