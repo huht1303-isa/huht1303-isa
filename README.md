@@ -95,10 +95,6 @@ Student researcher, Jan 2024 – Sep 2025.
 
 Python · PyTorch · DeepSpeed · C++ · TypeScript · React · Node.js
 
-**This year**
-
-Taking CS 111 (operating systems) and M51A (logic design). I'm posting notes and small experiments here as I go.
-
 ---
 
 Resume: [English](./Haotong_Hu_Resume_EN_1.pdf) · [中文](./Haotong_Hu_Resume_CN_1.pdf) · Reach me at isahht0621@g.ucla.edu.
