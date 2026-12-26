@@ -49,6 +49,7 @@ Real-time sign language → text translation. I owned the training side of the p
 
 Student researcher, Jan 2024 – Sep 2025.
 
+- Publication: [DOI: 10.5121/csit.2024.141402](https://doi.org/10.5121/csit.2024.141402) · [SciSpace](https://scispace.com/papers/a-self-reflective-retrieval-augmented-generation-system-to-6ny0xqfz9etw)
 - Built a self-reflective RAG architecture in LangChain with "reflective nodes" that check the quality of retrieved data before the model generates an answer
 - Designed a modular framework connecting unstructured data to LLM reasoning, which cut hallucination in long-sequence retrieval
 - Lead inventor on the Self-RAG algorithm patent application (#63/663,192)
