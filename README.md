@@ -2,17 +2,6 @@
 
 CS student at UCLA (class of 2029). I'm into AI, mostly the training side: getting models to learn something useful and figuring out why they don't. I'm also interested in product, meaning how AI actually ends up in front of people.
 
-## Selected Projects
-
-- [Distributed Agent Worker](https://github.com/huht1303-isa/distributed-agent-worker)
-  — Distributed task scheduling and worker management.
-- [Plan to Repo](https://github.com/huht1303-isa/plan-to-repo)
-  — Automated project planning and repository scaffolding.
-- [MCP Database Scanner](https://github.com/huht1303-isa/mcp-database-scanner)
-  — Read-only database schema discovery using MCP.
-- [Agent Provisioning](https://github.com/huht1303-isa/agent-provisioning)
-  — Agent lifecycle management and resource allocation simulation.
-
 **What I'm working on**
 
 <details>
@@ -41,7 +30,7 @@ Real-time sign language → text translation. I owned the training side of the p
 
 </details>
 
-<details>
+<details open>
 <summary><b>AI agent platform @ Agilean (intern)</b>: scheduling and worker registration for an internal R&D agent platform (Jul – Oct 2026)</summary>
 <br>
 
@@ -49,6 +38,19 @@ Real-time sign language → text translation. I owned the training side of the p
 - Built the end-to-end pipeline for multi-worker registration, environment provisioning and session scheduling
 - Built a **Plan-to-Repo** framework that plugs AI into existing dev workflows, with progress updates, decision points and result validation
 - Validated the platform on real enterprise projects (e.g. a Frappe/Lending management system)
+
+**Selected Projects**
+
+These standalone demos illustrate concepts I worked on during my Agilean internship.
+
+- [Distributed Agent Worker](https://github.com/huht1303-isa/distributed-agent-worker)
+  — Distributed task scheduling and worker management.
+- [Plan to Repo](https://github.com/huht1303-isa/plan-to-repo)
+  — Automated project planning and repository scaffolding.
+- [MCP Database Scanner](https://github.com/huht1303-isa/mcp-database-scanner)
+  — Read-only database schema discovery using MCP.
+- [Agent Provisioning](https://github.com/huht1303-isa/agent-provisioning)
+  — Agent lifecycle management and resource allocation simulation.
 
 </details>
 
