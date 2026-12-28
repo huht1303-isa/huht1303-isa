@@ -57,16 +57,21 @@ These standalone demos illustrate concepts I worked on during my Agilean interns
 **Before that**
 
 <details>
-<summary><b>Self-Reflective RAG</b>: published <i>A Self-Reflective Retrieval Augmented Generation System to Eliminate Hallucination in LLM Generation</i> (CSEIT 2024, London, UK), and I'm lead inventor on the patent application</summary>
+<summary><b>Self-Reflective RAG</b> · First author, CSEIT 2024 · Lead inventor on the patent application</summary>
 <br>
 
-Student researcher, Jan 2024 – Sep 2025.
+**Student researcher · Jan 2024 – Sep 2025**
 
-- Published in the proceedings of the [11th International Conference on Computer Science, Engineering and Information Technology (CSEIT 2024)](https://csitcp.net/volume/1414), London, United Kingdom, July 27–28, 2024; *Computer Science & Information Technology (CS & IT)*, Vol. 14, No. 14.
-- Publication links: [DOI: 10.5121/csit.2024.141402](https://doi.org/10.5121/csit.2024.141402) · [SciSpace](https://scispace.com/papers/a-self-reflective-retrieval-augmented-generation-system-to-6ny0xqfz9etw)
-- Built a self-reflective RAG architecture in LangChain with "reflective nodes" that check the quality of retrieved data before the model generates an answer
-- Designed a modular framework connecting unstructured data to LLM reasoning, which cut hallucination in long-sequence retrieval
-- Lead inventor on the Self-RAG algorithm patent application (#63/663,192)
+Which is harder for a retrieval-augmented generation system — answering questions across topics or going deeper on one?
+
+- I built a **LangChain** workflow in Python that filters web passages, asks ChatGPT to draft an answer from each relevant passage, and combines drafts that address the question.
+- **Across topics**, the system answered three questions accurately in one prompt. As we added more questions, the relevance check began discarding useful sources.
+- **Within one topic**, we added one detail at a time to the question. The answers stayed accurate and complete throughout that experiment.
+
+**Paper** · [A Self-Reflective Retrieval Augmented Generation System to Eliminate Hallucination in LLM Generation](https://doi.org/10.5121/csit.2024.141402)<br>
+Haotong Hu and Garret Washburn · [CSEIT 2024](https://csitcp.net/volume/1414), London, UK · [SciSpace](https://scispace.com/papers/a-self-reflective-retrieval-augmented-generation-system-to-6ny0xqfz9etw)
+
+**Patent application** · Lead inventor, Self-RAG algorithm (#63/663,192)
 
 </details>
 
