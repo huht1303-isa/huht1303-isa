@@ -2,6 +2,17 @@
 
 CS student at UCLA (class of 2029). I'm into AI, mostly the training side: getting models to learn something useful and figuring out why they don't. I'm also interested in product, meaning how AI actually ends up in front of people.
 
+## Selected Projects
+
+- [Distributed Agent Worker](https://github.com/huht1303-isa/distributed-agent-worker)
+  — Distributed task scheduling and worker management.
+- [Plan to Repo](https://github.com/huht1303-isa/plan-to-repo)
+  — Automated project planning and repository scaffolding.
+- [MCP Database Scanner](https://github.com/huht1303-isa/mcp-database-scanner)
+  — Read-only database schema discovery using MCP.
+- [Agent Provisioning](https://github.com/huht1303-isa/agent-provisioning)
+  — Agent lifecycle management and resource allocation simulation.
+
 **What I'm working on**
 
 <details>
