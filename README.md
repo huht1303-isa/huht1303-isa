@@ -17,7 +17,7 @@ CS student at UCLA (class of 2029). I'm into AI, mostly the training side: getti
 **Recently**
 
 <details>
-<summary><b>Sign language translation @ <a href="http://uclalemur.com">Lemur Lab, UCLA</a></b>: trained Uni-Sign and mT5 models on How2Sign, experimented with GRPO and DPO (Mar – Sep 2026)</summary>
+<summary><b>Sign language translation @ <a href="http://uclalemur.com">Lemur Lab, UCLA</a></b>: trained Uni-Sign and mT5 models on How2Sign, experimented with GRPO and DPO (Mar – Sep 2026) · <a href="https://github.com/huht1303-isa/preference-alignment-translator">Independent implementation</a></summary>
 <br>
 
 Real-time sign language → text translation. I owned the training side of the project.
