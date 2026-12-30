@@ -57,7 +57,7 @@ These standalone demos illustrate concepts I worked on during my Agilean interns
 **Before that**
 
 <details>
-<summary><b>Self-Reflective RAG</b> · <a href="https://aircconline.com/csit/papers/vol14/csit141402.pdf">Read paper (PDF)</a> · First author, CSEIT 2024 · Lead inventor on the patent application</summary>
+<summary><b>Self-Reflective RAG</b> · <a href="https://aircconline.com/csit/papers/vol14/csit141402.pdf">Read paper (PDF)</a> · <a href="https://github.com/huht1303-isa/self-reflective-rag">Code &amp; walkthrough</a> · First author, CSEIT 2024 · Lead inventor on the patent application</summary>
 <br>
 
 **Student researcher · Jan 2024 – Sep 2025**
